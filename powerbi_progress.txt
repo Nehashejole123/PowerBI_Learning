@@ -1,0 +1,15 @@
+# Day 1
+-[-] power_bi fundammentals
+-[-] Power_query basics
+-[-] Remove duplicates 
+-[-] merge and append
+-[-] Data modeling 
+
+# Day 2
+-[-] DAX fundammentals
+-[-] Measures
+-[-] calculated columns
+-[-] visualization 
+-[-] sales dashboard 
+
+[-] Sales ananlysis project 
